@@ -1,0 +1,41 @@
+# ==========================================================
+# Audio e video: troppo pesanti per Git, non versionarli qui.
+# Tienili su Drive/Dropbox/NAS/hard disk esterno.
+# (i file di progetto Reaper .RPP e .RPP-PROX restano testuali
+# e leggeri: NON sono esclusi, vengono versionati normalmente)
+# ==========================================================
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.mov
+*.mp4
+*.mkv
+*.avi
+*.wmv
+
+# ==========================================================
+# File di cache/temporanei di Reaper (rigenerabili, inutili da versionare)
+# ==========================================================
+*.reapeaks
+*.reaper-backup
+*-bak[0-9]*.RPP
+*.RPP-bak
+
+# ==========================================================
+# File di sistema
+# ==========================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ==========================================================
+# Eccezioni: se vuoi tenere UN file specifico nonostante le regole sopra
+# (es. un piccolo mp3 di riferimento davvero piccolo), aggiungi qui il path
+# esatto preceduto da "!", es:
+# !01_MATERIALE_REGIA/Reference_Musicali_Mood/temp_track_esempio.mp3
+# ==========================================================
