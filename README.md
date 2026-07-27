@@ -2,7 +2,7 @@
 
 Repository template per organizzare in modo professionale la scrittura di una colonna sonora per cortometraggio, con workflow basato su Reaper (progetto principale + subproject per ogni cue). Guida completa in [`docs/Guida_Organizzazione_Colonna_Sonora.md`](docs/Guida_Organizzazione_Colonna_Sonora.md).
 
-Questo repository resta su GitHub come **copia master del template**. Per ogni nuovo progetto scarichi una copia in locale e lavori lì — non serve creare un nuovo repository GitHub ogni volta.
+Questo repository resta su GitHub come **copia master del template**. Per ogni nuovo progetto scaricare una copia in locale e lavorare lì — non serve creare un nuovo repository GitHub ogni volta.
 
 ---
  
